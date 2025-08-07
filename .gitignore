@@ -1,0 +1,3 @@
+node_modules 
+env                
+//We don't want them to be public so we put these variables in git ignore
